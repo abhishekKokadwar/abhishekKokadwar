@@ -185,7 +185,7 @@ The most consistent thing I do — 306 active days, and the reason a cost-per-op
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/abhishekKokadwar/abhishekKokadwar@main/assets/oss.svg?v=ba78f8dd" width="92%" alt="Merged upstream pull requests, issues closed, the repos they landed in, and the most recent merges. Regenerated from the GitHub API." />
+<img src="https://cdn.jsdelivr.net/gh/abhishekKokadwar/abhishekKokadwar@main/assets/oss.svg?v=dc165b76" width="92%" alt="Merged upstream pull requests, issues closed, the repos they landed in, and the most recent merges. Regenerated from the GitHub API." />
 
 </div>
 
